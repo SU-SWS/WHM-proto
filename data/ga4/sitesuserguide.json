@@ -2,36 +2,36 @@
   "schemaVersion": 2,
   "siteKey": "sitesuserguide",
   "propertyId": "331314616",
-  "generatedAt": "2026-12-05T09:18:40.651Z",
+  "generatedAt": "2026-12-06T09:18:42.124Z",
   "periodDays": 90,
   "period": {
-    "start": "2026-09-06",
-    "end": "2026-12-04"
+    "start": "2026-09-07",
+    "end": "2026-12-05"
   },
   "pages": [
     {
       "path": "/",
-      "views": 1567,
-      "engagementRate": 0.524,
-      "sessions": 1456
+      "views": 1565,
+      "engagementRate": 0.5254,
+      "sessions": 1454
     },
     {
       "path": "/search",
-      "views": 926,
-      "engagementRate": 0.9481,
-      "sessions": 347
+      "views": 927,
+      "engagementRate": 0.9483,
+      "sessions": 348
     },
     {
       "path": "/build/working-text-editor/create-links/create-jump-links-using-id-tags",
-      "views": 364,
-      "engagementRate": 0.4162,
-      "sessions": 382
+      "views": 365,
+      "engagementRate": 0.4204,
+      "sessions": 383
     },
     {
       "path": "/support/launch-your-site",
-      "views": 280,
-      "engagementRate": 0.6756,
-      "sessions": 262
+      "views": 279,
+      "engagementRate": 0.6743,
+      "sessions": 261
     },
     {
       "path": "/user/login",
@@ -47,15 +47,15 @@
     },
     {
       "path": "/build/stanford-only-sites",
-      "views": 182,
-      "engagementRate": 0.5957,
-      "sessions": 141
+      "views": 181,
+      "engagementRate": 0.5929,
+      "sessions": 140
     },
     {
       "path": "/support",
-      "views": 146,
-      "engagementRate": 0.7919,
-      "sessions": 149
+      "views": 145,
+      "engagementRate": 0.7905,
+      "sessions": 148
     },
     {
       "path": "/build",
@@ -172,10 +172,10 @@
       "sessions": 86
     },
     {
-      "path": "/build/media-library/images",
+      "path": "/build/media-library/images/image-metadata",
       "views": 90,
-      "engagementRate": 0.6383,
-      "sessions": 94
+      "engagementRate": 0.4066,
+      "sessions": 91
     },
     {
       "path": "/release-notes",
@@ -190,40 +190,34 @@
       "sessions": 81
     },
     {
-      "path": "/build/media-library/images/image-metadata",
+      "path": "/build/media-library/images",
       "views": 89,
-      "engagementRate": 0.4111,
-      "sessions": 90
+      "engagementRate": 0.6344,
+      "sessions": 93
+    },
+    {
+      "path": "/build-and-design/manage-site-content/edit-delete-revert-and-unpublish-content",
+      "views": 86,
+      "engagementRate": 0.7024,
+      "sessions": 84
+    },
+    {
+      "path": "/build/best-practices/create-accessible-headings",
+      "views": 85,
+      "engagementRate": 0.3012,
+      "sessions": 83
     },
     {
       "path": "/manage-your-site/domains-and-urls",
-      "views": 87,
-      "engagementRate": 0.5889,
-      "sessions": 90
+      "views": 85,
+      "engagementRate": 0.6136,
+      "sessions": 88
     },
     {
       "path": "/meet-sws-team",
       "views": 85,
-      "engagementRate": 0.8868,
+      "engagementRate": 0.9057,
       "sessions": 53
-    },
-    {
-      "path": "/build-and-design/manage-site-content/edit-delete-revert-and-unpublish-content",
-      "views": 84,
-      "engagementRate": 0.7195,
-      "sessions": 82
-    },
-    {
-      "path": "/build/best-practices/create-accessible-headings",
-      "views": 84,
-      "engagementRate": 0.3049,
-      "sessions": 82
-    },
-    {
-      "path": "/build/taxonomy",
-      "views": 83,
-      "engagementRate": 0.8308,
-      "sessions": 65
     },
     {
       "path": "/support/attend-office-hours",
@@ -234,8 +228,14 @@
     {
       "path": "/build/create-and-edit-pages/add-anchor-navigation",
       "views": 82,
-      "engagementRate": 0.5699,
-      "sessions": 93
+      "engagementRate": 0.587,
+      "sessions": 92
+    },
+    {
+      "path": "/build/taxonomy",
+      "views": 82,
+      "engagementRate": 0.8438,
+      "sessions": 64
     },
     {
       "path": "/build/media-library/embeddable-media",
@@ -250,16 +250,16 @@
       "sessions": 80
     },
     {
+      "path": "/build/paragraphs",
+      "views": 75,
+      "engagementRate": 0.7368,
+      "sessions": 76
+    },
+    {
       "path": "/build/create-and-edit-pages/create-layouts-sections-and-paragraphs",
       "views": 74,
       "engagementRate": 0.7639,
       "sessions": 72
-    },
-    {
-      "path": "/build/paragraphs",
-      "views": 72,
-      "engagementRate": 0.7534,
-      "sessions": 73
     },
     {
       "path": "/build/media-library/images/image-sizes-and-specifications",
@@ -304,16 +304,16 @@
       "sessions": 48
     },
     {
-      "path": "/news-new",
-      "views": 62,
-      "engagementRate": 0.7719,
-      "sessions": 57
+      "path": "/about-stanford-sites/design/stanford-basic-theme",
+      "views": 60,
+      "engagementRate": 0.746,
+      "sessions": 63
     },
     {
-      "path": "/about-stanford-sites/design/stanford-basic-theme",
-      "views": 61,
-      "engagementRate": 0.7344,
-      "sessions": 64
+      "path": "/news-new",
+      "views": 60,
+      "engagementRate": 0.8,
+      "sessions": 55
     },
     {
       "path": "/build/media-library/google-forms",
@@ -326,12 +326,6 @@
       "views": 58,
       "engagementRate": 0.8065,
       "sessions": 62
-    },
-    {
-      "path": "/release-notes/list-known-issues",
-      "views": 58,
-      "engagementRate": 0.6429,
-      "sessions": 56
     },
     {
       "path": "/build/lists-and-filtered-lists",
@@ -350,6 +344,12 @@
       "views": 56,
       "engagementRate": 0.6429,
       "sessions": 56
+    },
+    {
+      "path": "/release-notes/list-known-issues",
+      "views": 56,
+      "engagementRate": 0.6481,
+      "sessions": 54
     },
     {
       "path": "/about-stanford-sites/stanford-sites-designs",
@@ -388,6 +388,12 @@
       "sessions": 36
     },
     {
+      "path": "/build/best-practices/create-accessible-headings/heading-examples",
+      "views": 53,
+      "engagementRate": 0.5,
+      "sessions": 50
+    },
+    {
       "path": "/build/media-library",
       "views": 53,
       "engagementRate": 0.8542,
@@ -402,7 +408,7 @@
     {
       "path": "/get-started-stanford-sites",
       "views": 52,
-      "engagementRate": 0.7959,
+      "engagementRate": 0.8163,
       "sessions": 49
     },
     {
@@ -416,12 +422,6 @@
       "views": 51,
       "engagementRate": 0.2549,
       "sessions": 51
-    },
-    {
-      "path": "/build/best-practices/create-accessible-headings/heading-examples",
-      "views": 51,
-      "engagementRate": 0.5208,
-      "sessions": 48
     },
     {
       "path": "/build/create-and-edit-pages/add-page-main-menu",
@@ -479,9 +479,9 @@
     },
     {
       "path": "/build/paragraphs/card-paragraph",
-      "views": 47,
-      "engagementRate": 0.775,
-      "sessions": 40
+      "views": 46,
+      "engagementRate": 0.7949,
+      "sessions": 39
     },
     {
       "path": "/build/person-profile-page/person-taxonomy",
@@ -544,12 +544,6 @@
       "sessions": 42
     },
     {
-      "path": "/build/opportunity-content-type",
-      "views": 43,
-      "engagementRate": 0.7742,
-      "sessions": 31
-    },
-    {
       "path": "/build/person-profile-page/person-profile-importer",
       "views": 43,
       "engagementRate": 0.5806,
@@ -562,22 +556,34 @@
       "sessions": 37
     },
     {
-      "path": "/news-new/news-rss-feed",
-      "views": 43,
-      "engagementRate": 0.6341,
-      "sessions": 41
-    },
-    {
       "path": "/build/media-library/add-and-use-files-media-library/ensure-accessible-documents",
       "views": 42,
       "engagementRate": 0.5122,
       "sessions": 41
     },
     {
+      "path": "/build/opportunity-content-type",
+      "views": 42,
+      "engagementRate": 0.7667,
+      "sessions": 30
+    },
+    {
       "path": "/manage-your-site/menus-other-sitewide-features/local-footer-modifications",
       "views": 42,
       "engagementRate": 0.7111,
       "sessions": 45
+    },
+    {
+      "path": "/manage-your-site/sitewide-features",
+      "views": 42,
+      "engagementRate": 0.72,
+      "sessions": 25
+    },
+    {
+      "path": "/news-new/news-rss-feed",
+      "views": 42,
+      "engagementRate": 0.65,
+      "sessions": 40
     },
     {
       "path": "/support/accessibility-support/make-content-accessible/interactive-element-does-not-meet-minimum",
@@ -608,12 +614,6 @@
       "views": 41,
       "engagementRate": 0.9459,
       "sessions": 37
-    },
-    {
-      "path": "/manage-your-site/sitewide-features",
-      "views": 41,
-      "engagementRate": 0.75,
-      "sessions": 24
     },
     {
       "path": "/support/site-content-health-checklist",
@@ -688,6 +688,12 @@
       "sessions": 46
     },
     {
+      "path": "/build/taxonomy/taxonomy-best-practices",
+      "views": 37,
+      "engagementRate": 0.7778,
+      "sessions": 36
+    },
+    {
       "path": "/build/working-text-editor/mathjax-displaying-math-notation-your-page",
       "views": 37,
       "engagementRate": 0.4595,
@@ -710,12 +716,6 @@
       "views": 36,
       "engagementRate": 0.4444,
       "sessions": 27
-    },
-    {
-      "path": "/build/taxonomy/taxonomy-best-practices",
-      "views": 36,
-      "engagementRate": 0.8,
-      "sessions": 35
     },
     {
       "path": "/manage-your-site/find-manage-site-content/bulk-edit-content",
@@ -832,6 +832,12 @@
       "sessions": 34
     },
     {
+      "path": "/build/create-and-edit-pages/text-editing-basics/create-links",
+      "views": 32,
+      "engagementRate": 0.5,
+      "sessions": 24
+    },
+    {
       "path": "/build/lists-and-filtered-lists/comparing-teaser-and-lists",
       "views": 32,
       "engagementRate": 0.6364,
@@ -846,7 +852,7 @@
     {
       "path": "/build/policy-content-type",
       "views": 32,
-      "engagementRate": 0.8462,
+      "engagementRate": 0.8846,
       "sessions": 26
     },
     {
@@ -860,12 +866,6 @@
       "views": 32,
       "engagementRate": 0.5152,
       "sessions": 33
-    },
-    {
-      "path": "/build/create-and-edit-pages/text-editing-basics/create-links",
-      "views": 31,
-      "engagementRate": 0.4783,
-      "sessions": 23
     },
     {
       "path": "/build/create-and-edit-pages/text-editing-basics/text-editing-toolbar",
@@ -890,12 +890,6 @@
       "views": 31,
       "engagementRate": 0.6129,
       "sessions": 31
-    },
-    {
-      "path": "/about-stanford-sites/glossary-terms",
-      "views": 30,
-      "engagementRate": 0.56,
-      "sessions": 25
     },
     {
       "path": "/build/create-and-edit-web-pages/create-layouts-sections-and-paragraphs",
@@ -934,10 +928,16 @@
       "sessions": 30
     },
     {
+      "path": "/about-stanford-sites/glossary-terms",
+      "views": 29,
+      "engagementRate": 0.5833,
+      "sessions": 24
+    },
+    {
       "path": "/build/create-and-edit-pages/text-editing-basics/create-links/create-buttons-and-action-links",
       "views": 29,
-      "engagementRate": 0.5,
-      "sessions": 30
+      "engagementRate": 0.4688,
+      "sessions": 32
     },
     {
       "path": "/events",
@@ -1024,6 +1024,12 @@
       "sessions": 28
     },
     {
+      "path": "/build/people/person-content-type-profile-pages",
+      "views": 27,
+      "engagementRate": 0.3667,
+      "sessions": 30
+    },
+    {
       "path": "/manage-your-site/domains-and-urls/how-bulk-upload-redirects",
       "views": 27,
       "engagementRate": 0.6897,
@@ -1048,12 +1054,6 @@
       "sessions": 28
     },
     {
-      "path": "/build/people/person-content-type-profile-pages",
-      "views": 26,
-      "engagementRate": 0.3793,
-      "sessions": 29
-    },
-    {
       "path": "/build/publication-content-type",
       "views": 26,
       "engagementRate": 0.7895,
@@ -1068,7 +1068,7 @@
     {
       "path": "/people/examples",
       "views": 26,
-      "engagementRate": 0.9,
+      "engagementRate": 0.95,
       "sessions": 20
     },
     {
@@ -1096,6 +1096,12 @@
       "sessions": 25
     },
     {
+      "path": "/news/stanford-sites-v623-released-6182026",
+      "views": 25,
+      "engagementRate": 0.7273,
+      "sessions": 22
+    },
+    {
       "path": "/build/media-library/images/add-images-media-library",
       "views": 24,
       "engagementRate": 0.76,
@@ -1114,10 +1120,10 @@
       "sessions": 24
     },
     {
-      "path": "/news/stanford-sites-v623-released-6182026",
+      "path": "/get-started-stanford-sites/stanford-sites-intranet-guide/choose-service-internal-content",
       "views": 24,
-      "engagementRate": 0.7619,
-      "sessions": 21
+      "engagementRate": 0.3636,
+      "sessions": 11
     },
     {
       "path": "/support/accessibility-support/accessibility-testing/checking-page-accessibility",
@@ -1130,6 +1136,12 @@
       "views": 23,
       "engagementRate": 0.75,
       "sessions": 28
+    },
+    {
+      "path": "/build/best-practices/best-practices-providing-contact-information",
+      "views": 23,
+      "engagementRate": 0.36,
+      "sessions": 25
     },
     {
       "path": "/build/build-ai-ready-site/use-meta-tags-ai-friendly-pages/default-page-metadata",
@@ -1186,12 +1198,6 @@
       "sessions": 24
     },
     {
-      "path": "/build/best-practices/best-practices-providing-contact-information",
-      "views": 22,
-      "engagementRate": 0.375,
-      "sessions": 24
-    },
-    {
       "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
       "views": 22,
       "engagementRate": 0.7917,
@@ -1210,16 +1216,16 @@
       "sessions": 16
     },
     {
+      "path": "/build/people/pre-built-people-list-page",
+      "views": 22,
+      "engagementRate": 0.5789,
+      "sessions": 19
+    },
+    {
       "path": "/events/past",
       "views": 22,
       "engagementRate": 0.8095,
       "sessions": 21
-    },
-    {
-      "path": "/get-started-stanford-sites/stanford-sites-intranet-guide/choose-service-internal-content",
-      "views": 22,
-      "engagementRate": 0.4444,
-      "sessions": 9
     },
     {
       "path": "/news/release-notes/7x",
@@ -1318,12 +1324,6 @@
       "sessions": 20
     },
     {
-      "path": "/build/people/pre-built-people-list-page",
-      "views": 19,
-      "engagementRate": 0.5625,
-      "sessions": 16
-    },
-    {
       "path": "/build/taxonomy/shared-tags",
       "views": 19,
       "engagementRate": 0.75,
@@ -1384,12 +1384,6 @@
       "sessions": 17
     },
     {
-      "path": "/build/lists-and-filtered-lists/update-legacy-version-filtered-page",
-      "views": 18,
-      "engagementRate": 0.6667,
-      "sessions": 18
-    },
-    {
       "path": "/build/media-library/categorize-images-videos-and-other-media",
       "views": 18,
       "engagementRate": 0.5556,
@@ -1411,12 +1405,6 @@
       "path": "/people/developers",
       "views": 18,
       "engagementRate": 1,
-      "sessions": 18
-    },
-    {
-      "path": "/stanford-only-sites/stanford-sites-intranet-guide/access-security/file-sharing-strategies-intranet",
-      "views": 18,
-      "engagementRate": 0.4444,
       "sessions": 18
     },
     {
@@ -1450,10 +1438,22 @@
       "sessions": 16
     },
     {
+      "path": "/build/lists-and-filtered-lists/update-legacy-version-filtered-page",
+      "views": 17,
+      "engagementRate": 0.7059,
+      "sessions": 17
+    },
+    {
       "path": "/build/stanford-sites-intranet-guide",
       "views": 17,
       "engagementRate": 0.6667,
       "sessions": 18
+    },
+    {
+      "path": "/events/uit-tech-training-sessions",
+      "views": 17,
+      "engagementRate": 0.7647,
+      "sessions": 17
     },
     {
       "path": "/news/design",
@@ -1488,7 +1488,13 @@
     {
       "path": "/people/example-person",
       "views": 17,
-      "engagementRate": 0.8235,
+      "engagementRate": 0.8824,
+      "sessions": 17
+    },
+    {
+      "path": "/stanford-only-sites/stanford-sites-intranet-guide/access-security/file-sharing-strategies-intranet",
+      "views": 17,
+      "engagementRate": 0.4706,
       "sessions": 17
     },
     {
@@ -1518,7 +1524,7 @@
     {
       "path": "/build/courses-content-type-and-importer/pre-built-courses-list-page",
       "views": 16,
-      "engagementRate": 0.4375,
+      "engagementRate": 0.5,
       "sessions": 16
     },
     {
@@ -1666,12 +1672,6 @@
       "sessions": 15
     },
     {
-      "path": "/events/uit-tech-training-sessions",
-      "views": 15,
-      "engagementRate": 0.8667,
-      "sessions": 15
-    },
-    {
       "path": "/manage-your-site/analytics-and-marketing-tools",
       "views": 15,
       "engagementRate": 0.5714,
@@ -1858,12 +1858,6 @@
       "sessions": 14
     },
     {
-      "path": "/node/191",
-      "views": 14,
-      "engagementRate": 0.8571,
-      "sessions": 14
-    },
-    {
       "path": "/node/2656",
       "views": 14,
       "engagementRate": 0.9231,
@@ -2000,6 +1994,12 @@
       "views": 13,
       "engagementRate": 0.9231,
       "sessions": 13
+    },
+    {
+      "path": "/get-started-stanford-sites/replace-or-remove-default-content",
+      "views": 13,
+      "engagementRate": 0.7,
+      "sessions": 10
     },
     {
       "path": "/news/accessibility-scan-changes",
@@ -2140,6 +2140,12 @@
       "sessions": 14
     },
     {
+      "path": "/about-stanford-sites-platform/accessibility-commitment",
+      "views": 12,
+      "engagementRate": 0.5556,
+      "sessions": 9
+    },
+    {
       "path": "/about-stanford-sites/stanford-sites-policies/university-policies-related-website-ownership-3",
       "views": 12,
       "engagementRate": 0.9167,
@@ -2156,6 +2162,12 @@
       "views": 12,
       "engagementRate": 0.8333,
       "sessions": 12
+    },
+    {
+      "path": "/build/create-and-edit-web-pages/text-editing-basics",
+      "views": 12,
+      "engagementRate": 0.5455,
+      "sessions": 11
     },
     {
       "path": "/build/create-and-edit-web-pages/text-editing-basics/images-and-other-media-text-area",
@@ -2180,12 +2192,6 @@
       "views": 12,
       "engagementRate": 1,
       "sessions": 12
-    },
-    {
-      "path": "/get-started-stanford-sites/replace-or-remove-default-content",
-      "views": 12,
-      "engagementRate": 0.7778,
-      "sessions": 9
     },
     {
       "path": "/get-started-stanford-sites/stanford-sites-intranet-guide",
@@ -2213,6 +2219,12 @@
     },
     {
       "path": "/news/stanford-sites-v400-released-7122023-7162023",
+      "views": 12,
+      "engagementRate": 1,
+      "sessions": 12
+    },
+    {
+      "path": "/node/191",
       "views": 12,
       "engagementRate": 1,
       "sessions": 12
@@ -2248,12 +2260,6 @@
       "sessions": 12
     },
     {
-      "path": "/about-stanford-sites-platform/accessibility-commitment",
-      "views": 11,
-      "engagementRate": 0.625,
-      "sessions": 8
-    },
-    {
       "path": "/about-stanford-sites-platform/stanford-sites-policies",
       "views": 11,
       "engagementRate": 0.3,
@@ -2278,10 +2284,10 @@
       "sessions": 11
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics",
+      "path": "/build-and-design/site-organization-menus/manage-site-search/enhance-site-search/federated-search",
       "views": 11,
-      "engagementRate": 0.6,
-      "sessions": 10
+      "engagementRate": 0.5455,
+      "sessions": 11
     },
     {
       "path": "/build/create-and-edit-web-pages/text-editing-basics/text-editing-toolbar",
@@ -2308,12 +2314,6 @@
       "sessions": 10
     },
     {
-      "path": "/build-and-design/site-organization-menus/manage-site-search/enhance-site-search/federated-search",
-      "views": 10,
-      "engagementRate": 0.6,
-      "sessions": 10
-    },
-    {
       "path": "/build/best-practices/copyright-notices-sites",
       "views": 10,
       "engagementRate": 0.7273,
@@ -2329,6 +2329,12 @@
       "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-external-documents",
       "views": 10,
       "engagementRate": 0.4,
+      "sessions": 10
+    },
+    {
+      "path": "/build/paragraphs/stat-cards",
+      "views": 10,
+      "engagementRate": 0.3,
       "sessions": 10
     },
     {
@@ -2368,12 +2374,6 @@
       "sessions": 9
     },
     {
-      "path": "/build/paragraphs/stat-cards",
-      "views": 9,
-      "engagementRate": 0.3333,
-      "sessions": 9
-    },
-    {
       "path": "/events/example-event",
       "views": 9,
       "engagementRate": 1,
@@ -2394,13 +2394,13 @@
     {
       "path": "/about-stanford-sites-platform",
       "views": 8,
-      "engagementRate": 0.3333,
+      "engagementRate": 0.4444,
       "sessions": 9
     },
     {
       "path": "/about-stanford-sites-platform/stanford-sites-design",
       "views": 8,
-      "engagementRate": 0.625,
+      "engagementRate": 0.75,
       "sessions": 8
     },
     {
@@ -2500,6 +2500,12 @@
       "sessions": 6
     },
     {
+      "path": "/about-stanford-sites-platform/web-application-firewall-waf",
+      "views": 6,
+      "engagementRate": 0.3333,
+      "sessions": 6
+    },
+    {
       "path": "/build/event-content-type/stanford-events-widget",
       "views": 6,
       "engagementRate": 0.3333,
@@ -2554,12 +2560,6 @@
       "sessions": 5
     },
     {
-      "path": "/about-stanford-sites-platform/web-application-firewall-waf",
-      "views": 5,
-      "engagementRate": 0.4,
-      "sessions": 5
-    },
-    {
       "path": "/about-stanford-sites/stanford-sites-design",
       "views": 5,
       "engagementRate": 0.4,
@@ -2582,6 +2582,12 @@
       "views": 5,
       "engagementRate": 0.25,
       "sessions": 4
+    },
+    {
+      "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/political-campaign-and",
+      "views": 5,
+      "engagementRate": 0.4,
+      "sessions": 5
     },
     {
       "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/stanford-identity",
@@ -2626,6 +2632,12 @@
       "sessions": 4
     },
     {
+      "path": "/build/create-and-edit-web-pages/text-editing-basics/tables",
+      "views": 4,
+      "engagementRate": 0,
+      "sessions": 4
+    },
+    {
       "path": "/build/forms",
       "views": 4,
       "engagementRate": 0.5,
@@ -2638,9 +2650,9 @@
       "sessions": 4
     },
     {
-      "path": "/news/release-notes",
+      "path": "/manage-your-site/sitewide-features/local-footer",
       "views": 4,
-      "engagementRate": 0.75,
+      "engagementRate": 0.25,
       "sessions": 4
     },
     {
@@ -2657,12 +2669,6 @@
     },
     {
       "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/ownership-and-use-stanford",
-      "views": 4,
-      "engagementRate": 0.5,
-      "sessions": 4
-    },
-    {
-      "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/political-campaign-and",
       "views": 4,
       "engagementRate": 0.5,
       "sessions": 4
@@ -2740,12 +2746,6 @@
       "sessions": 3
     },
     {
-      "path": "/manage-your-site/sitewide-features/local-footer",
-      "views": 3,
-      "engagementRate": 0.3333,
-      "sessions": 3
-    },
-    {
       "path": "/manage-your-site/sitewide-features/menus",
       "views": 3,
       "engagementRate": 0.3333,
@@ -2770,19 +2770,25 @@
       "sessions": 4
     },
     {
+      "path": "//checkout/",
+      "views": 2,
+      "engagementRate": 0,
+      "sessions": 2
+    },
+    {
       "path": "/about-stanford-sites/university-policies/stanford-identity-guide",
       "views": 2,
       "engagementRate": 0.5,
       "sessions": 2
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics/images-videos-and-embeddables-text-area",
+      "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-externally-stored-documents",
       "views": 2,
       "engagementRate": 0,
       "sessions": 2
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics/tables",
+      "path": "/build/create-and-edit-web-pages/text-editing-basics/images-videos-and-embeddables-text-area",
       "views": 2,
       "engagementRate": 0,
       "sessions": 2
@@ -2803,6 +2809,12 @@
       "path": "/manage-your-site/sitewide-features/manage-global-message",
       "views": 2,
       "engagementRate": 0,
+      "sessions": 2
+    },
+    {
+      "path": "/news/release-notes",
+      "views": 2,
+      "engagementRate": 1,
       "sessions": 2
     },
     {
@@ -2830,13 +2842,13 @@
       "sessions": 2
     },
     {
-      "path": "//checkout/",
+      "path": "/about-stanford-sites-platform/stanford-sites-design/minimally-branded-subtheme",
       "views": 1,
       "engagementRate": 0,
       "sessions": 1
     },
     {
-      "path": "/about-stanford-sites-platform/stanford-sites-design/minimally-branded-subtheme",
+      "path": "/about-stanford-sites-platform/stanford-sites-design/stanford-basic-theme",
       "views": 1,
       "engagementRate": 0,
       "sessions": 1
@@ -2849,12 +2861,6 @@
     },
     {
       "path": "/build-and-design/working-text-editor/doing-more-text-editor",
-      "views": 1,
-      "engagementRate": 0,
-      "sessions": 1
-    },
-    {
-      "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-externally-stored-documents",
       "views": 1,
       "engagementRate": 0,
       "sessions": 1
@@ -3002,12 +3008,6 @@
       "views": 1,
       "engagementRate": 1,
       "sessions": 1
-    },
-    {
-      "path": "/news/stanford-sites-v120-released-05212020",
-      "views": 0,
-      "engagementRate": 0,
-      "sessions": 1
     }
   ],
   "titles": [
@@ -3120,24 +3120,16 @@
       "title": "Manage Branding and Logo Options | Stanford Sites User Guide"
     },
     {
-      "path": "/build/media-library/images",
-      "title": "Images | Stanford Sites User Guide"
+      "path": "/build/media-library/images/image-metadata",
+      "title": "Image Metadata | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-pages",
       "title": "Create and Edit Pages | Stanford Sites User Guide"
     },
     {
-      "path": "/build/media-library/images/image-metadata",
-      "title": "Image Metadata | Stanford Sites User Guide"
-    },
-    {
-      "path": "/manage-your-site/domains-and-urls",
-      "title": "Domains and URLs | Stanford Sites User Guide"
-    },
-    {
-      "path": "/meet-sws-team",
-      "title": "Meet the SWS Team | Stanford Sites User Guide"
+      "path": "/build/media-library/images",
+      "title": "Images | Stanford Sites User Guide"
     },
     {
       "path": "/build-and-design/manage-site-content/edit-delete-revert-and-unpublish-content",
@@ -3148,8 +3140,12 @@
       "title": "Create Accessible Headings | Stanford Sites User Guide"
     },
     {
-      "path": "/build/taxonomy",
-      "title": "Taxonomy | Stanford Sites User Guide"
+      "path": "/manage-your-site/domains-and-urls",
+      "title": "Domains and URLs | Stanford Sites User Guide"
+    },
+    {
+      "path": "/meet-sws-team",
+      "title": "Meet the SWS Team | Stanford Sites User Guide"
     },
     {
       "path": "/support/attend-office-hours",
@@ -3158,6 +3154,10 @@
     {
       "path": "/build/create-and-edit-pages/add-anchor-navigation",
       "title": "Add Anchor Navigation | Stanford Sites User Guide"
+    },
+    {
+      "path": "/build/taxonomy",
+      "title": "Taxonomy | Stanford Sites User Guide"
     },
     {
       "path": "/build/media-library/embeddable-media",
@@ -3172,12 +3172,12 @@
       "title": "What's New | Stanford Sites User Guide"
     },
     {
-      "path": "/build/create-and-edit-pages/create-layouts-sections-and-paragraphs",
-      "title": "Create Layouts with Sections and Paragraphs | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/paragraphs",
       "title": "Paragraphs | Stanford Sites User Guide"
+    },
+    {
+      "path": "/build/create-and-edit-pages/create-layouts-sections-and-paragraphs",
+      "title": "Create Layouts with Sections and Paragraphs | Stanford Sites User Guide"
     },
     {
       "path": "/build/media-library/images/image-sizes-and-specifications",
@@ -3208,12 +3208,12 @@
       "title": "Text Area Paragraph | Stanford Sites User Guide"
     },
     {
-      "path": "/news-new",
-      "title": "News/Spotlights | Stanford Sites User Guide"
-    },
-    {
       "path": "/about-stanford-sites/design/stanford-basic-theme",
       "title": "Stanford Basic Theme | Stanford Sites User Guide"
+    },
+    {
+      "path": "/news-new",
+      "title": "News/Spotlights | Stanford Sites User Guide"
     },
     {
       "path": "/build/media-library/google-forms",
@@ -3222,10 +3222,6 @@
     {
       "path": "/build/build-ai-ready-site",
       "title": "Build an AI-Ready Site | Stanford Sites User Guide"
-    },
-    {
-      "path": "/release-notes/list-known-issues",
-      "title": "Known Issues | Stanford Sites User Guide"
     },
     {
       "path": "/build/lists-and-filtered-lists",
@@ -3238,6 +3234,10 @@
     {
       "path": "/manage-your-site/marketing-and-analytics/use-google-analytics-your-site",
       "title": "Use Google Analytics on your site | Stanford Sites User Guide"
+    },
+    {
+      "path": "/release-notes/list-known-issues",
+      "title": "Known Issues | Stanford Sites User Guide"
     },
     {
       "path": "/about-stanford-sites/stanford-sites-designs",
@@ -3264,6 +3264,10 @@
       "title": "Accessibility Commitment | Stanford Sites User Guide"
     },
     {
+      "path": "/build/best-practices/create-accessible-headings/heading-examples",
+      "title": "Heading Examples | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/media-library",
       "title": "Media Library | Stanford Sites User Guide"
     },
@@ -3282,10 +3286,6 @@
     {
       "path": "/about-stanford-sites/stanford-sites-policies/stanford-sites-renewal-and-retirement",
       "title": "6. Stanford Sites Renewal and Retirement | Stanford Sites User Guide"
-    },
-    {
-      "path": "/build/best-practices/create-accessible-headings/heading-examples",
-      "title": "Heading Examples | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-pages/add-page-main-menu",
@@ -3364,10 +3364,6 @@
       "title": "Typography | Stanford Sites User Guide"
     },
     {
-      "path": "/build/opportunity-content-type",
-      "title": "Opportunity Content Type | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/person-profile-page/person-profile-importer",
       "title": "Person Profile Importer | Stanford Sites User Guide"
     },
@@ -3376,16 +3372,24 @@
       "title": "Create Links | Stanford Sites User Guide"
     },
     {
-      "path": "/news-new/news-rss-feed",
-      "title": "News RSS Feed | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/media-library/add-and-use-files-media-library/ensure-accessible-documents",
       "title": "Ensure Accessible Documents | Stanford Sites User Guide"
     },
     {
+      "path": "/build/opportunity-content-type",
+      "title": "Opportunity Content Type | Stanford Sites User Guide"
+    },
+    {
       "path": "/manage-your-site/menus-other-sitewide-features/local-footer-modifications",
       "title": "Local Footer Modifications | Stanford Sites User Guide"
+    },
+    {
+      "path": "/manage-your-site/sitewide-features",
+      "title": "Sitewide Features | Stanford Sites User Guide"
+    },
+    {
+      "path": "/news-new/news-rss-feed",
+      "title": "News RSS Feed | Stanford Sites User Guide"
     },
     {
       "path": "/support/accessibility-support/make-content-accessible/interactive-element-does-not-meet-minimum",
@@ -3406,10 +3410,6 @@
     {
       "path": "/get-started/site-settings",
       "title": "Site Settings | Stanford Sites User Guide"
-    },
-    {
-      "path": "/manage-your-site/sitewide-features",
-      "title": "Sitewide Features | Stanford Sites User Guide"
     },
     {
       "path": "/support/site-content-health-checklist",
@@ -3460,6 +3460,10 @@
       "title": "Recommended Image Sizes | Stanford Sites User Guide"
     },
     {
+      "path": "/build/taxonomy/taxonomy-best-practices",
+      "title": "Taxonomy Best Practices | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/working-text-editor/mathjax-displaying-math-notation-your-page",
       "title": "MathJax: Displaying math notation on your page | Stanford Sites User Guide"
     },
@@ -3474,10 +3478,6 @@
     {
       "path": "/build/create-and-edit-pages/text-editing-basics/do-more-text-editor",
       "title": "Do More with the Text Editor | Stanford Sites User Guide"
-    },
-    {
-      "path": "/build/taxonomy/taxonomy-best-practices",
-      "title": "Taxonomy Best Practices | Stanford Sites User Guide"
     },
     {
       "path": "/manage-your-site/find-manage-site-content/bulk-edit-content",
@@ -3556,6 +3556,10 @@
       "title": "Requested Features | Stanford Sites User Guide"
     },
     {
+      "path": "/build/create-and-edit-pages/text-editing-basics/create-links",
+      "title": "Create Links | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/lists-and-filtered-lists/comparing-teaser-and-lists",
       "title": "Comparing Teaser and Lists | Stanford Sites User Guide"
     },
@@ -3576,10 +3580,6 @@
       "title": "Fix issues from Siteimprove | Stanford Sites User Guide"
     },
     {
-      "path": "/build/create-and-edit-pages/text-editing-basics/create-links",
-      "title": "Create Links | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/create-and-edit-pages/text-editing-basics/text-editing-toolbar",
       "title": "Text Editing Toolbar | Stanford Sites User Guide"
     },
@@ -3594,10 +3594,6 @@
     {
       "path": "/news/stanford-sites-v702-released-9232026",
       "title": "Stanford Sites v7.0.2 Released – 9/23/2026 | Stanford Sites User Guide"
-    },
-    {
-      "path": "/about-stanford-sites/glossary-terms",
-      "title": "Glossary of Terms | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-web-pages/create-layouts-sections-and-paragraphs",
@@ -3622,6 +3618,10 @@
     {
       "path": "/news-new/news-article-display",
       "title": "News Article Display | Stanford Sites User Guide"
+    },
+    {
+      "path": "/about-stanford-sites/glossary-terms",
+      "title": "Glossary of Terms | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-pages/text-editing-basics/create-links/create-buttons-and-action-links",
@@ -3684,6 +3684,10 @@
       "title": "FAQ - Accordion List | Stanford Sites User Guide"
     },
     {
+      "path": "/build/people/person-content-type-profile-pages",
+      "title": "Person Content Type (Profile Pages) | Stanford Sites User Guide"
+    },
+    {
       "path": "/manage-your-site/domains-and-urls/how-bulk-upload-redirects",
       "title": "How to Bulk Upload Redirects | Stanford Sites User Guide"
     },
@@ -3698,10 +3702,6 @@
     {
       "path": "/build/paragraphs/lists-paragraph/lists-paragraph-examples",
       "title": "Lists Paragraph Examples | Stanford Sites User Guide"
-    },
-    {
-      "path": "/build/people/person-content-type-profile-pages",
-      "title": "Person Content Type (Profile Pages) | Stanford Sites User Guide"
     },
     {
       "path": "/build/publication-content-type",
@@ -3736,6 +3736,10 @@
       "title": "Clone page(s) | Stanford Sites User Guide"
     },
     {
+      "path": "/news/stanford-sites-v623-released-6182026",
+      "title": "Stanford Sites v6.2.3 Released – 6/18/2026 | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/media-library/images/add-images-media-library",
       "title": "Add Images to the Media Library | Stanford Sites User Guide"
     },
@@ -3748,8 +3752,8 @@
       "title": "Basic Page Type (Taxonomy) | Stanford Sites User Guide"
     },
     {
-      "path": "/news/stanford-sites-v623-released-6182026",
-      "title": "Stanford Sites v6.2.3 Released – 6/18/2026 | Stanford Sites User Guide"
+      "path": "/get-started-stanford-sites/stanford-sites-intranet-guide/choose-service-internal-content",
+      "title": "Choose a Service for Internal Content | Stanford Sites User Guide"
     },
     {
       "path": "/support/accessibility-support/accessibility-testing/checking-page-accessibility",
@@ -3758,6 +3762,10 @@
     {
       "path": "/build/add-content-page/working-sections/section-options",
       "title": "Section Options | Stanford Sites User Guide"
+    },
+    {
+      "path": "/build/best-practices/best-practices-providing-contact-information",
+      "title": "Best Practices for Providing Contact Information | Stanford Sites User Guide"
     },
     {
       "path": "/build/build-ai-ready-site/use-meta-tags-ai-friendly-pages/default-page-metadata",
@@ -3792,10 +3800,6 @@
       "title": "Add or Hide External Link Icons | Stanford Sites User Guide"
     },
     {
-      "path": "/build/best-practices/best-practices-providing-contact-information",
-      "title": "Best Practices for Providing Contact Information | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
       "title": "Card Paragraph Examples | Stanford Sites User Guide"
     },
@@ -3808,16 +3812,16 @@
       "title": "Person Profile Importer | Stanford Sites User Guide"
     },
     {
+      "path": "/build/people/pre-built-people-list-page",
+      "title": "Pre-Built People List Page | Stanford Sites User Guide"
+    },
+    {
       "path": "/design/faculty-subtheme",
       "title": "Faculty Subtheme | Stanford Sites User Guide"
     },
     {
       "path": "/events/past",
       "title": "Past events | Stanford Sites User Guide"
-    },
-    {
-      "path": "/get-started-stanford-sites/stanford-sites-intranet-guide/choose-service-internal-content",
-      "title": "Choose a Service for Internal Content | Stanford Sites User Guide"
     },
     {
       "path": "/news/release-notes/7x",
@@ -3884,10 +3888,6 @@
       "title": "Import events from the Stanford Events calendar | Stanford Sites User Guide"
     },
     {
-      "path": "/build/people/pre-built-people-list-page",
-      "title": "Pre-Built People List Page | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/taxonomy/shared-tags",
       "title": "Shared Tags | Stanford Sites User Guide"
     },
@@ -3928,10 +3928,6 @@
       "title": "7. Personal Sites on Stanford Sites | Stanford Sites User Guide"
     },
     {
-      "path": "/build/lists-and-filtered-lists/update-legacy-version-filtered-page",
-      "title": "Update from a legacy version of the filtered page | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/media-library/categorize-images-videos-and-other-media",
       "title": "Categorize Images, Videos, and other Media | Stanford Sites User Guide"
     },
@@ -3946,10 +3942,6 @@
     {
       "path": "/people/developers",
       "title": "Developers | Stanford Sites User Guide"
-    },
-    {
-      "path": "/stanford-only-sites/stanford-sites-intranet-guide/access-security/file-sharing-strategies-intranet",
-      "title": "File Sharing Strategies for Intranet Owners | Stanford Sites User Guide"
     },
     {
       "path": "/support/site-launch-checklist/about-subdomains",
@@ -3972,8 +3964,16 @@
       "title": "Advanced Options for the Lists and Filtered Lists Paragraph | Stanford Sites User Guide"
     },
     {
+      "path": "/build/lists-and-filtered-lists/update-legacy-version-filtered-page",
+      "title": "Update from a legacy version of the filtered page | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/stanford-sites-intranet-guide",
       "title": "Stanford Sites Intranet Guide | Stanford Sites User Guide"
+    },
+    {
+      "path": "/events/uit-tech-training-sessions",
+      "title": "UIT Tech Training Sessions | Stanford Sites User Guide"
     },
     {
       "path": "/news/design",
@@ -3998,6 +3998,10 @@
     {
       "path": "/people/example-person",
       "title": "User Guide Example: Person Content Type | Stanford Sites User Guide"
+    },
+    {
+      "path": "/stanford-only-sites/stanford-sites-intranet-guide/access-security/file-sharing-strategies-intranet",
+      "title": "File Sharing Strategies for Intranet Owners | Stanford Sites User Guide"
     },
     {
       "path": "/stanford-only-sites/stanford-sites-intranet-guide/access-security/page-level-access-role-intranets",
@@ -4114,10 +4118,6 @@
     {
       "path": "/events/stanford-sites-onboarding-sessions",
       "title": "Stanford Sites Onboarding Sessions | Stanford Sites User Guide"
-    },
-    {
-      "path": "/events/uit-tech-training-sessions",
-      "title": "UIT Tech Training Sessions | Stanford Sites User Guide"
     },
     {
       "path": "/manage-your-site/analytics-and-marketing-tools",
@@ -4240,10 +4240,6 @@
       "title": "Stanford Sites v6.1.0 Released – 12/3/2025 | Stanford Sites User Guide"
     },
     {
-      "path": "/node/191",
-      "title": "Update the Site Name | Stanford Sites User Guide"
-    },
-    {
       "path": "/node/2656",
       "title": "Stanford Sites v5.0.0 Released – 11/2/2023 | Stanford Sites User Guide"
     },
@@ -4334,6 +4330,10 @@
     {
       "path": "/events/lecturepresentationtalk",
       "title": "Lecture/Presentation/Talk | Stanford Sites User Guide"
+    },
+    {
+      "path": "/get-started-stanford-sites/replace-or-remove-default-content",
+      "title": "Replace or Remove Default Content | Stanford Sites User Guide"
     },
     {
       "path": "/news/accessibility-scan-changes",
@@ -4428,6 +4428,10 @@
       "title": "Container Element is Empty | Stanford Sites User Guide"
     },
     {
+      "path": "/about-stanford-sites-platform/accessibility-commitment",
+      "title": "Accessibility Commitment | Stanford Sites User Guide"
+    },
+    {
       "path": "/about-stanford-sites/stanford-sites-policies/university-policies-related-website-ownership-3",
       "title": "2.9 Political, Campaign and Lobbying Activities | Stanford Sites User Guide"
     },
@@ -4438,6 +4442,10 @@
     {
       "path": "/build/add-content-page/working-sections/vertical-dividers-section",
       "title": "Vertical Dividers for a Section | Stanford Sites User Guide"
+    },
+    {
+      "path": "/build/create-and-edit-web-pages/text-editing-basics",
+      "title": "Text Editing Basics | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-web-pages/text-editing-basics/images-and-other-media-text-area",
@@ -4454,10 +4462,6 @@
     {
       "path": "/events/exhibition",
       "title": "Exhibition | Stanford Sites User Guide"
-    },
-    {
-      "path": "/get-started-stanford-sites/replace-or-remove-default-content",
-      "title": "Replace or Remove Default Content | Stanford Sites User Guide"
     },
     {
       "path": "/get-started-stanford-sites/stanford-sites-intranet-guide",
@@ -4480,6 +4484,10 @@
       "title": "Stanford Sites v4.0.0 Released — 7/12/2023 to 7/16/2023 | Stanford Sites User Guide"
     },
     {
+      "path": "/node/191",
+      "title": "Update the Site Name | Stanford Sites User Guide"
+    },
+    {
       "path": "/people/cynthia-mijares",
       "title": "Cynthia Mijares | Stanford Sites User Guide"
     },
@@ -4500,10 +4508,6 @@
       "title": "Stanford Sites Intranet FAQs | Stanford Sites User Guide"
     },
     {
-      "path": "/about-stanford-sites-platform/accessibility-commitment",
-      "title": "Accessibility Commitment | Stanford Sites User Guide"
-    },
-    {
       "path": "/about-stanford-sites-platform/stanford-sites-policies",
       "title": "Stanford Sites Policies | Stanford Sites User Guide"
     },
@@ -4520,8 +4524,8 @@
       "title": "2.5 Terms of Use | Stanford Sites User Guide"
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics",
-      "title": "Text Editing Basics | Stanford Sites User Guide"
+      "path": "/build-and-design/site-organization-menus/manage-site-search/enhance-site-search/federated-search",
+      "title": "Federated Search | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-web-pages/text-editing-basics/text-editing-toolbar",
@@ -4536,10 +4540,6 @@
       "title": "Text & Typography Choices on Stanford Sites | Stanford Sites User Guide"
     },
     {
-      "path": "/build-and-design/site-organization-menus/manage-site-search/enhance-site-search/federated-search",
-      "title": "Federated Search | Stanford Sites User Guide"
-    },
-    {
       "path": "/build/best-practices/copyright-notices-sites",
       "title": "Copyright Notices on Sites | Stanford Sites User Guide"
     },
@@ -4550,6 +4550,10 @@
     {
       "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-external-documents",
       "title": "Link to External Documents | Stanford Sites User Guide"
+    },
+    {
+      "path": "/build/paragraphs/stat-cards",
+      "title": "Stat Cards | Stanford Sites User Guide"
     },
     {
       "path": "/build/people/person-taxonomy",
@@ -4578,10 +4582,6 @@
     {
       "path": "/build/paragraphs/accordions",
       "title": "Accordions | Stanford Sites User Guide"
-    },
-    {
-      "path": "/build/paragraphs/stat-cards",
-      "title": "Stat Cards | Stanford Sites User Guide"
     },
     {
       "path": "/events/example-event",
@@ -4672,6 +4672,10 @@
       "title": "Glossary of Terms | Stanford Sites User Guide"
     },
     {
+      "path": "/about-stanford-sites-platform/web-application-firewall-waf",
+      "title": "Web Application Firewall (WAF) | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/event-content-type/stanford-events-widget",
       "title": "Stanford Events Widget | Stanford Sites User Guide"
     },
@@ -4708,10 +4712,6 @@
       "title": "Included Modules | Stanford Sites User Guide"
     },
     {
-      "path": "/about-stanford-sites-platform/web-application-firewall-waf",
-      "title": "Web Application Firewall (WAF) | Stanford Sites User Guide"
-    },
-    {
       "path": "/about-stanford-sites/stanford-sites-design",
       "title": "Stanford Sites Design | Stanford Sites User Guide"
     },
@@ -4726,6 +4726,10 @@
     {
       "path": "/get-started-stanford-sites/log",
       "title": "Log In | Stanford Sites User Guide"
+    },
+    {
+      "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/political-campaign-and",
+      "title": "2.9 Political, Campaign and Lobbying Activities | Stanford Sites User Guide"
     },
     {
       "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/stanford-identity",
@@ -4756,6 +4760,10 @@
       "title": "2.7 Stanford.EDU Name Assignment Policy | Stanford Sites User Guide"
     },
     {
+      "path": "/build/create-and-edit-web-pages/text-editing-basics/tables",
+      "title": "Tables | Stanford Sites User Guide"
+    },
+    {
       "path": "/build/forms",
       "title": "Forms | Stanford Sites User Guide"
     },
@@ -4764,8 +4772,8 @@
       "title": "Spacers | Stanford Sites User Guide"
     },
     {
-      "path": "/news/release-notes",
-      "title": "Release notes | Stanford Sites User Guide"
+      "path": "/manage-your-site/sitewide-features/local-footer",
+      "title": "Local Footer | Stanford Sites User Guide"
     },
     {
       "path": "/news/stanford-sites-v23-released-12092021",
@@ -4778,10 +4786,6 @@
     {
       "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/ownership-and-use-stanford",
       "title": "2.1 Ownership and Use of Stanford Trademarks and Images | Stanford Sites User Guide"
-    },
-    {
-      "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/political-campaign-and",
-      "title": "2.9 Political, Campaign and Lobbying Activities | Stanford Sites User Guide"
     },
     {
       "path": "/stanford-sites-policies/2-university-policies-related-website-ownership/terms-use",
@@ -4832,10 +4836,6 @@
       "title": "Solar Eclipse | Stanford Sites User Guide"
     },
     {
-      "path": "/manage-your-site/sitewide-features/local-footer",
-      "title": "Local Footer | Stanford Sites User Guide"
-    },
-    {
       "path": "/manage-your-site/sitewide-features/menus",
       "title": "Menus | Stanford Sites User Guide"
     },
@@ -4852,16 +4852,20 @@
       "title": "2.8 Social Media Guidelines | Stanford Sites User Guide"
     },
     {
+      "path": "//checkout/",
+      "title": "Stanford Sites User Guide"
+    },
+    {
       "path": "/about-stanford-sites/university-policies/stanford-identity-guide",
       "title": "2.6 Stanford Identity | Stanford Sites User Guide"
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics/images-videos-and-embeddables-text-area",
-      "title": "Images, Videos, and Embeddables in a Text Area | Stanford Sites User Guide"
+      "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-externally-stored-documents",
+      "title": "Link to Externally-Stored Documents | Stanford Sites User Guide"
     },
     {
-      "path": "/build/create-and-edit-web-pages/text-editing-basics/tables",
-      "title": "Tables | Stanford Sites User Guide"
+      "path": "/build/create-and-edit-web-pages/text-editing-basics/images-videos-and-embeddables-text-area",
+      "title": "Images, Videos, and Embeddables in a Text Area | Stanford Sites User Guide"
     },
     {
       "path": "/build/paragraphs/filtered-lists-paragraph",
@@ -4874,6 +4878,10 @@
     {
       "path": "/manage-your-site/sitewide-features/manage-global-message",
       "title": "Manage Global Message | Stanford Sites User Guide"
+    },
+    {
+      "path": "/news/release-notes",
+      "title": "Release notes | Stanford Sites User Guide"
     },
     {
       "path": "/news/stanford-sites-v200-released-02182021",
@@ -4892,12 +4900,12 @@
       "title": "Expertise | Stanford Sites User Guide"
     },
     {
-      "path": "//checkout/",
-      "title": "Stanford Sites User Guide"
-    },
-    {
       "path": "/about-stanford-sites-platform/stanford-sites-design/minimally-branded-subtheme",
       "title": "Minimally Branded Subtheme | Stanford Sites User Guide"
+    },
+    {
+      "path": "/about-stanford-sites-platform/stanford-sites-design/stanford-basic-theme",
+      "title": "Stanford Basic Theme | Stanford Sites User Guide"
     },
     {
       "path": "/about-stanford-sites/university-policies/report-alleged-copyright-infringement",
@@ -4906,10 +4914,6 @@
     {
       "path": "/build-and-design/working-text-editor/doing-more-text-editor",
       "title": "Do More with the Text Editor | Stanford Sites User Guide"
-    },
-    {
-      "path": "/build/create-and-edit-pages/text-editing-basics/create-links/link-externally-stored-documents",
-      "title": "Link to Externally-Stored Documents | Stanford Sites User Guide"
     },
     {
       "path": "/build/create-and-edit-web-pages/text-editing-basics/add-math-notation-mathjax",
@@ -5039,7 +5043,7 @@
     },
     {
       "month": "2026-12",
-      "views": 529
+      "views": 575
     }
   ],
   "searchTerms": [
