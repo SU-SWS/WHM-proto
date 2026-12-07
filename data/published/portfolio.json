@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "sites": [
     {
       "key": "sitesuserguide",
       "name": "Stanford Sites user guide",
       "url": "https://sitesuserguide.stanford.edu",
-      "state": "attention",
-      "verdict": "Needs attention: issues sit on some of your busiest pages.",
-      "siteTargetScore": 96.53,
+      "state": "ok",
+      "verdict": "In good shape, with 21 fixes worth making.",
+      "siteTargetScore": 97.93,
       "accessibilityScore": 92.6,
       "brokenLinks": 44,
       "openOwnerIssues": 21,
