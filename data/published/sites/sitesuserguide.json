@@ -7,17 +7,17 @@
   "checkedAt": "2026-12-11",
   "state": "attention",
   "verdict": "Needs attention: issues sit on some of your busiest pages.",
-  "lede": "Your Site Target Score is 97.93, the same as the last check. Issues sit on your home page, your busiest page. Fewer visitors stay on “Create Jump Links Using ID Tags” than on most of your pages. Fixing the first two items helps the most visitors. 5 items are being handled by SWS.",
+  "lede": "Your Site Target Score is 97.94, the same as the last check. Issues sit on your home page, your busiest page. Fewer visitors stay on “Create Jump Links Using ID Tags” than on most of your pages. Fixing the first two items helps the most visitors. 5 items are being handled by SWS.",
   "readings": {
     "siteTargetScore": {
-      "value": 97.93,
-      "change": 0,
+      "value": 97.94,
+      "change": 0.01,
       "source": "live",
       "goal": 100
     },
     "accessibilityScore": {
-      "value": 92.6,
-      "change": 0,
+      "value": 92.59,
+      "change": -0.01,
       "source": "live"
     },
     "brokenLinks": {
@@ -59,7 +59,7 @@
         98.22,
         97.87,
         96.53,
-        97.93
+        97.94
       ]
     },
     "accessibilityScore": {
@@ -72,7 +72,7 @@
         92.72,
         92.73,
         91.66,
-        92.6
+        92.59
       ]
     },
     "brokenLinks": {
@@ -1942,49 +1942,10 @@
       }
     },
     {
-      "type": "policy-lorem-ipsum",
-      "scope": "Found on 4 pages.",
-      "reason": "None are on your 5 busiest pages.",
-      "rank": 13,
-      "siteimproveUrl": null,
-      "source": "live",
-      "pages": [
-        {
-          "path": "/support/site-content-health-checklist",
-          "views": 43,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223228239"
-        },
-        {
-          "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
-          "views": 24,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2211126058"
-        },
-        {
-          "path": "/publications/journal-article-example-publication",
-          "views": 13,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2242566751"
-        },
-        {
-          "path": "/build/create-and-edit-pages/create-layouts-sections-and-paragraphs/create-columns-sections/vertical",
-          "views": 7,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=36014902998"
-        }
-      ],
-      "progress": {
-        "since": "2026-12-06",
-        "fixed": 0,
-        "added": 0
-      }
-    },
-    {
       "type": "policy-bad-alt-text",
       "scope": "Found on 6 pages.",
       "reason": "None are on your 5 busiest pages.",
-      "rank": 14,
+      "rank": 13,
       "siteimproveUrl": null,
       "source": "live",
       "pages": [
@@ -2017,11 +1978,56 @@
           "views": 6,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=36017449697"
+        },
+        {
+          "path": "/build/images/image-focal-point",
+          "views": 1,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=37447891347"
         }
       ],
       "progress": {
         "since": "2026-12-06",
         "fixed": 1,
+        "added": 0
+      }
+    },
+    {
+      "type": "policy-lorem-ipsum",
+      "scope": "Found on 4 pages.",
+      "reason": "None are on your 5 busiest pages.",
+      "rank": 14,
+      "siteimproveUrl": null,
+      "source": "live",
+      "pages": [
+        {
+          "path": "/support/site-content-health-checklist",
+          "views": 43,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223228239"
+        },
+        {
+          "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
+          "views": 24,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2211126058"
+        },
+        {
+          "path": "/publications/journal-article-example-publication",
+          "views": 13,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2242566751"
+        },
+        {
+          "path": "/build/create-and-edit-pages/create-layouts-sections-and-paragraphs/create-columns-sections/vertical",
+          "views": 7,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=36014902998"
+        }
+      ],
+      "progress": {
+        "since": "2026-12-06",
+        "fixed": 0,
         "added": 0
       }
     },
@@ -2105,7 +2111,7 @@
     },
     {
       "type": "policy-large-pictures",
-      "scope": "62 images match this Stanford policy.",
+      "scope": "68 images match this Stanford policy.",
       "reason": "In Siteimprove, open Policy and find “[SEO][QA] Large Pictures (Dimensions of 2000+ wide or 1000+ tall)” to see each one.",
       "rank": 19,
       "siteimproveUrl": null,

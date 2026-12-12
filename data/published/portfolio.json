@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "sites": [
     {
       "key": "sitesuserguide",
@@ -8,8 +8,8 @@
       "url": "https://sitesuserguide.stanford.edu",
       "state": "attention",
       "verdict": "Needs attention: issues sit on some of your busiest pages.",
-      "siteTargetScore": 97.93,
-      "accessibilityScore": 92.6,
+      "siteTargetScore": 97.94,
+      "accessibilityScore": 92.59,
       "brokenLinks": 41,
       "openOwnerIssues": 21,
       "checkedAt": "2026-12-11",
