@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "runId": "49273189567",
-  "startedAt": "2026-12-14T11:13:43.206Z",
-  "finishedAt": "2026-12-14T11:13:57.910Z",
+  "runId": "49526841847",
+  "startedAt": "2026-12-15T11:13:14.681Z",
+  "finishedAt": "2026-12-15T11:13:30.878Z",
   "sites": {
     "sitesuserguide": {
       "result": "complete",
       "reason": "policy “[QA] Google Docs” has no WHM issue type; policy “[QA] Google Docs Forms” has no WHM issue type; policy “[QA] Links to Stanford Digital Repository (sdr.stanford.edu)” has no WHM issue type; policy “[A11y] Captions Project: YouTube Links” has no WHM issue type; policy “[A11y] [QA] Documents” has no WHM issue type; policy “[QA] Service Now - Get Help” has no WHM issue type",
-      "finishedAt": "2026-12-14T11:13:57.906Z",
+      "finishedAt": "2026-12-15T11:13:30.875Z",
       "source": "live"
     },
     "webservices": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-14T11:13:57.906Z",
+      "finishedAt": "2026-12-15T11:13:30.876Z",
       "source": "sample"
     },
     "decanter": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-14T11:13:57.907Z",
+      "finishedAt": "2026-12-15T11:13:30.877Z",
       "source": "sample"
     }
   }
