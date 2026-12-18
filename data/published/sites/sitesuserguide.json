@@ -1079,7 +1079,7 @@
     },
     {
       "type": "broken",
-      "scope": "50 broken links on 33 pages.",
+      "scope": "50 broken links on 32 pages.",
       "reason": "None are on your 5 busiest pages.",
       "rank": 5,
       "siteimproveUrl": null,
@@ -1116,12 +1116,6 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=28345361627"
         },
         {
-          "path": "/build/working-text-editor/tables/customize-tables",
-          "views": 27,
-          "count": 3,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2205768975"
-        },
-        {
           "path": "/support/accessibility-support",
           "views": 27,
           "count": 3,
@@ -1154,7 +1148,7 @@
         {
           "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
           "views": 22,
-          "count": 2,
+          "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2211126058"
         },
         {
@@ -1208,7 +1202,7 @@
         {
           "path": "/about-stanford-sites-platform/stanford-sites-design/text-typography-choices-stanford-sites",
           "views": 8,
-          "count": 2,
+          "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=36938612064"
         },
         {
