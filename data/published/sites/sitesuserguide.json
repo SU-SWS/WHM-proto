@@ -106,71 +106,64 @@
     "viewsSource": "live",
     "periodDays": 90,
     "engagementSource": "live",
-    "engagementAsOf": "2026-12-18",
-    "typicalEngagement": 0.697,
+    "engagementAsOf": "2026-12-19",
+    "typicalEngagement": 0.7143,
     "pages": [
       {
         "path": "/",
         "title": "Stanford Sites User Guide",
-        "views": 1412,
-        "engagementRate": 0.5249,
+        "views": 1397,
+        "engagementRate": 0.5279,
         "openIssues": 1
       },
       {
         "path": "/build/working-text-editor/create-links/create-jump-links-using-id-tags",
         "title": "Create Jump Links Using ID Tags",
-        "views": 345,
-        "engagementRate": 0.4148,
+        "views": 343,
+        "engagementRate": 0.4143,
         "lowEngagement": true,
         "openIssues": 0
       },
       {
         "path": "/support/launch-your-site",
         "title": "Launch your site",
-        "views": 258,
-        "engagementRate": 0.6653,
+        "views": 254,
+        "engagementRate": 0.661,
         "openIssues": 0
       },
       {
         "path": "/support",
         "title": "Support",
-        "views": 144,
-        "engagementRate": 0.7517,
+        "views": 143,
+        "engagementRate": 0.7568,
         "openIssues": 0
       },
       {
         "path": "/build",
         "title": "Build",
-        "views": 124,
-        "engagementRate": 0.8938,
+        "views": 123,
+        "engagementRate": 0.9099,
         "openIssues": 0
       },
       {
         "path": "/manage-your-site",
         "title": "Manage Your Site",
-        "views": 124,
-        "engagementRate": 0.8899,
+        "views": 123,
+        "engagementRate": 0.8981,
         "openIssues": 0
       },
       {
         "path": "/build/stanford-only-sites",
         "title": "Stanford-Only Sites",
-        "views": 123,
-        "engagementRate": 0.5149,
+        "views": 122,
+        "engagementRate": 0.52,
         "openIssues": 0
       },
       {
         "path": "/build/people",
         "title": "People",
-        "views": 114,
-        "engagementRate": 0.7273,
-        "openIssues": 0
-      },
-      {
-        "path": "/get-started/request-new-site",
-        "title": "Request a New Site",
-        "views": 111,
-        "engagementRate": 0.6415,
+        "views": 112,
+        "engagementRate": 0.7467,
         "openIssues": 0
       },
       {
@@ -179,6 +172,13 @@
         "views": 109,
         "engagementRate": 0.5217,
         "openIssues": 2
+      },
+      {
+        "path": "/get-started/request-new-site",
+        "title": "Request a New Site",
+        "views": 108,
+        "engagementRate": 0.6505,
+        "openIssues": 0
       }
     ]
   },
@@ -193,13 +193,13 @@
       "pages": [
         {
           "path": "/",
-          "views": 1412,
+          "views": 1397,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=2202959107#/sia-r113/failed"
         },
         {
           "path": "/events",
-          "views": 28,
+          "views": 27,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=2223738625#/sia-r113/failed"
         },
@@ -268,13 +268,13 @@
         },
         {
           "path": "/build/best-practices/create-accessible-headings",
-          "views": 85,
+          "views": 84,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216357383"
         },
         {
           "path": "/build/build-ai-ready-site",
-          "views": 58,
+          "views": 56,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=27845793734"
         },
@@ -298,31 +298,31 @@
         },
         {
           "path": "/release-notes/stanford-sites-roadmap",
-          "views": 41,
+          "views": 40,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2221815524"
         },
         {
           "path": "/support/accessibility-support/make-content-accessible",
-          "views": 40,
+          "views": 38,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2222620891"
         },
         {
           "path": "/build/opportunity-content-type",
-          "views": 40,
+          "views": 38,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2210062907"
         },
         {
           "path": "/build-and-design/site-organization-menus/manage-site-search/enhance-site-search",
-          "views": 39,
+          "views": 38,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2218228592"
         },
         {
           "path": "/build/create-and-edit-pages/text-editing-basics/add-text-styles",
-          "views": 36,
+          "views": 35,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=19487217198"
         },
@@ -334,25 +334,25 @@
         },
         {
           "path": "/support/accessibility-support/fix-issues-siteimprove",
-          "views": 30,
+          "views": 29,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223226827"
         },
         {
           "path": "/news/stanford-sites-v700-released-942026",
-          "views": 29,
+          "views": 27,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=28347557315"
         },
         {
           "path": "/build/working-text-editor/tables/customize-tables",
-          "views": 27,
+          "views": 26,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2205768975"
         },
         {
           "path": "/support/accessibility-support",
-          "views": 27,
+          "views": 26,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2222234137"
         },
@@ -511,7 +511,7 @@
       "pages": [
         {
           "path": "/build/media-library/embeddable-media/find-media-and-embeddables",
-          "views": 33,
+          "views": 31,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=2214012231"
         },
@@ -526,12 +526,6 @@
           "views": 19,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=2238019933"
-        },
-        {
-          "path": "/news/release-notes/7x",
-          "views": 18,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=28347792835"
         },
         {
           "path": "/news/stanford-sites-news",
@@ -550,6 +544,12 @@
           "views": 18,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=8031498754"
+        },
+        {
+          "path": "/news/release-notes/7x",
+          "views": 17,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=28347792835"
         },
         {
           "path": "/news/stanford-sites-v520-released-3282024",
@@ -684,12 +684,6 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=2234166914"
         },
         {
-          "path": "/events/other",
-          "views": 14,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=16211774014"
-        },
-        {
           "path": "/news/stanford-sites-v511-released-2222024",
           "views": 14,
           "count": 1,
@@ -766,6 +760,12 @@
           "views": 13,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=2234168228"
+        },
+        {
+          "path": "/events/other",
+          "views": 13,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/SeoV2/Page?pageId=16211774014"
         },
         {
           "path": "/news/release-notes/5x",
@@ -958,25 +958,25 @@
       "pages": [
         {
           "path": "/build/best-practices/create-accessible-headings",
-          "views": 85,
+          "views": 84,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216357383"
         },
         {
           "path": "/build/event-content-type",
-          "views": 78,
+          "views": 75,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2207814073"
         },
         {
           "path": "/build/best-practices/write-web",
-          "views": 76,
+          "views": 75,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216355830"
         },
         {
           "path": "/build/media-library/stanford-digital-repository",
-          "views": 66,
+          "views": 64,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=28810326306"
         },
@@ -988,13 +988,13 @@
         },
         {
           "path": "/build/media-library/embeddable-media/add-transcripts-or-longer-descriptions",
-          "views": 44,
+          "views": 43,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214014183"
         },
         {
           "path": "/support/your-questions-answered",
-          "views": 43,
+          "views": 42,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223736627"
         },
@@ -1006,19 +1006,19 @@
         },
         {
           "path": "/build/lists-and-filtered-lists",
-          "views": 40,
+          "views": 39,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2210648515"
         },
         {
           "path": "/manage-your-site/menus-other-sitewide-features/main-navigation-menu/add-custom-menu-item",
-          "views": 36,
+          "views": 35,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2217283299"
         },
         {
           "path": "/support/accessibility-support",
-          "views": 27,
+          "views": 26,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2222234137"
         },
@@ -1079,7 +1079,7 @@
     },
     {
       "type": "broken",
-      "scope": "50 broken links on 32 pages.",
+      "scope": "50 broken links on 31 pages.",
       "reason": "None are on your 5 busiest pages.",
       "rank": 5,
       "siteimproveUrl": null,
@@ -1105,33 +1105,27 @@
         },
         {
           "path": "/release-notes/stanford-sites-roadmap",
-          "views": 41,
+          "views": 40,
           "count": 2,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2221815524"
         },
         {
           "path": "/build-and-design/site-organization-menus/manage-site-search/add-metadata-basic-page",
-          "views": 29,
+          "views": 27,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=28345361627"
         },
         {
           "path": "/support/accessibility-support",
-          "views": 27,
+          "views": 26,
           "count": 3,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2222234137"
         },
         {
           "path": "/manage-your-site/domains-and-urls/how-bulk-upload-redirects",
-          "views": 27,
+          "views": 26,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2219822861"
-        },
-        {
-          "path": "/support/accessibility-support/accessibility-testing",
-          "views": 25,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2222654769"
         },
         {
           "path": "/build/event-content-type/import-events-stanford-events-calendar",
@@ -1140,22 +1134,16 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=32073437567"
         },
         {
-          "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
-          "views": 22,
+          "path": "/support/accessibility-support/accessibility-testing",
+          "views": 24,
           "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2211126058"
+          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2222654769"
         },
         {
           "path": "/build/event-content-type/event-series",
-          "views": 22,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=26247820857"
-        },
-        {
-          "path": "/build/taxonomy/shared-tags",
           "views": 21,
           "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2215406998"
+          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=26247820857"
         },
         {
           "path": "/people/example-person",
@@ -1165,13 +1153,19 @@
         },
         {
           "path": "/manage-your-site/marketing-and-analytics/add-social-media-marketing-tools",
-          "views": 20,
+          "views": 19,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2219828311"
         },
         {
+          "path": "/build/taxonomy/shared-tags",
+          "views": 19,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2215406998"
+        },
+        {
           "path": "/build/taxonomy/courses-taxonomy",
-          "views": 20,
+          "views": 19,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/QualityAssurance/1062154/PageDetails/Report?PageId=2215405087"
         },
@@ -1294,27 +1288,15 @@
       "pages": [
         {
           "path": "/build/best-practices/create-accessible-headings",
-          "views": 85,
+          "views": 84,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216357383"
         },
         {
           "path": "/build/media-library/embeddable-media/add-transcripts-or-longer-descriptions",
-          "views": 44,
+          "views": 43,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214014183"
-        },
-        {
-          "path": "/release-notes/stanford-sites-roadmap",
-          "views": 41,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2221815524"
-        },
-        {
-          "path": "/support/site-content-health-checklist",
-          "views": 41,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223228239"
         },
         {
           "path": "/build/create-and-edit-web-pages/create-layouts-sections-and-paragraphs",
@@ -1323,28 +1305,40 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=33512432605"
         },
         {
-          "path": "/build/opportunity-content-type",
+          "path": "/release-notes/stanford-sites-roadmap",
           "views": 40,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2221815524"
+        },
+        {
+          "path": "/build/opportunity-content-type",
+          "views": 38,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2210062907"
         },
         {
-          "path": "/release-notes/requested-features",
-          "views": 34,
+          "path": "/support/site-content-health-checklist",
+          "views": 38,
           "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2222231220"
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223228239"
         },
         {
-          "path": "/build/media-library/embeddable-media/find-media-and-embeddables",
+          "path": "/release-notes/requested-features",
           "views": 33,
           "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214012231"
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2222231220"
         },
         {
           "path": "/build/people/person-profile-importer",
           "views": 32,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=33999138694"
+        },
+        {
+          "path": "/build/media-library/embeddable-media/find-media-and-embeddables",
+          "views": 31,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214012231"
         },
         {
           "path": "/build/lists-and-filtered-lists/lists",
@@ -1354,13 +1348,13 @@
         },
         {
           "path": "/manage-your-site/user-accounts-and-roles/workgroup-mapping-and-user-roles",
-          "views": 28,
+          "views": 27,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2218681614"
         },
         {
           "path": "/build/event-content-type/event-taxonomies",
-          "views": 25,
+          "views": 24,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2945216893"
         },
@@ -1411,7 +1405,7 @@
       "pages": [
         {
           "path": "/build/best-practices/write-web",
-          "views": 76,
+          "views": 75,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216355830"
         },
@@ -1423,7 +1417,7 @@
         },
         {
           "path": "/build/media-library/embeddable-media/add-transcripts-or-longer-descriptions",
-          "views": 44,
+          "views": 43,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214014183"
         },
@@ -1440,12 +1434,6 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=8032505169"
         },
         {
-          "path": "/av/content-accessibility-and-stanford-sites",
-          "views": 17,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=7626326699"
-        },
-        {
           "path": "/build/create-and-edit-web-pages/text-editing-basics/tables",
           "views": 16,
           "count": 1,
@@ -1456,6 +1444,12 @@
           "views": 16,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=7625914420"
+        },
+        {
+          "path": "/av/content-accessibility-and-stanford-sites",
+          "views": 15,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=7626326699"
         }
       ],
       "progress": {
@@ -1479,16 +1473,16 @@
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=2238019933#/sia-r53/failed"
         },
         {
-          "path": "/news/release-notes/7x",
-          "views": 18,
-          "count": 1,
-          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=28347792835#/sia-r53/failed"
-        },
-        {
           "path": "/news/stanford-sites-news",
           "views": 18,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=2231092813#/sia-r53/failed"
+        },
+        {
+          "path": "/news/release-notes/7x",
+          "views": 17,
+          "count": 1,
+          "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/A11Y/Page?pageId=28347792835#/sia-r53/failed"
         },
         {
           "path": "/news/sws-service-news",
@@ -1762,7 +1756,7 @@
         },
         {
           "path": "/manage-your-site/menus-other-sitewide-features/local-footer-modifications/add-emails-and-phone",
-          "views": 31,
+          "views": 30,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2217646185"
         },
@@ -1930,7 +1924,7 @@
       "pages": [
         {
           "path": "/tour/site-organization-menus/branding-and-logo-lockup-options",
-          "views": 85,
+          "views": 83,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2217647767"
         },
@@ -1975,7 +1969,7 @@
         },
         {
           "path": "/build/taxonomy/shared-tags/create-list-related-content-using-shared-tags",
-          "views": 16,
+          "views": 15,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2216353022"
         },
@@ -2008,13 +2002,13 @@
       "pages": [
         {
           "path": "/support/site-content-health-checklist",
-          "views": 41,
+          "views": 38,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2223228239"
         },
         {
           "path": "/build/paragraphs/card-paragraph/card-paragraph-examples",
-          "views": 22,
+          "views": 21,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2211126058"
         },
@@ -2047,7 +2041,7 @@
       "pages": [
         {
           "path": "/build/media-library/embeddable-media/add-transcripts-or-longer-descriptions",
-          "views": 44,
+          "views": 43,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=2214014183"
         }
@@ -2095,7 +2089,7 @@
       "pages": [
         {
           "path": "/news/planned-outage-june-19-21-workgroup-access-impacts-stanford-sites-and-stanford-sites-intranet",
-          "views": 16,
+          "views": 15,
           "count": 1,
           "siteimproveUrl": "https://my2.us.siteimprove.com/Inspector/1062154/Policy/Page?pageId=18092119125"
         }
@@ -2383,7 +2377,7 @@
   ],
   "siteSearch": {
     "source": "live",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "periodDays": 90,
     "terms": [
       {
@@ -2399,15 +2393,15 @@
         "count": 7
       },
       {
-        "term": "schema",
-        "count": 7
-      },
-      {
         "term": "image size",
         "count": 6
       },
       {
         "term": "accessibility",
+        "count": 5
+      },
+      {
+        "term": "schema",
         "count": 5
       },
       {
@@ -2436,7 +2430,7 @@
   "analytics": {
     "provider": "ga4",
     "source": "live",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "periodDays": 90
   }
 }
