@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "runId": "50617263459",
-  "startedAt": "2026-12-20T11:08:46.335Z",
-  "finishedAt": "2026-12-20T11:09:04.664Z",
+  "runId": "50787394239",
+  "startedAt": "2026-12-21T11:09:54.899Z",
+  "finishedAt": "2026-12-21T11:10:21.055Z",
   "sites": {
     "sitesuserguide": {
       "result": "complete",
-      "reason": "policy “[QA] Google Docs” has no WHM issue type; policy “[QA] Google Docs Forms” has no WHM issue type; policy “[QA] Links to Stanford Digital Repository (sdr.stanford.edu)” has no WHM issue type; policy “[A11y] Captions Project: YouTube Links” has no WHM issue type; policy “[A11y] [QA] Documents” has no WHM issue type; policy “[QA] Service Now - Get Help” has no WHM issue type",
-      "finishedAt": "2026-12-20T11:09:04.661Z",
+      "reason": "accessibility rule 20 (“ARIA attribute does not exist”) has no WHM issue type; policy “[QA] Google Docs” has no WHM issue type; policy “[QA] Google Docs Forms” has no WHM issue type; policy “[QA] Links to Stanford Digital Repository (sdr.stanford.edu)” has no WHM issue type; policy “[A11y] Captions Project: YouTube Links” has no WHM issue type; policy “[A11y] [QA] Documents” has no WHM issue type; policy “[QA] Service Now - Get Help” has no WHM issue type",
+      "finishedAt": "2026-12-21T11:10:21.052Z",
       "source": "live"
     },
     "webservices": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-20T11:09:04.663Z",
+      "finishedAt": "2026-12-21T11:10:21.053Z",
       "source": "sample"
     },
     "decanter": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-20T11:09:04.663Z",
+      "finishedAt": "2026-12-21T11:10:21.053Z",
       "source": "sample"
     }
   }
