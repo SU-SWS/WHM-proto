@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "runId": "50787394239",
-  "startedAt": "2026-12-21T11:09:54.899Z",
-  "finishedAt": "2026-12-21T11:10:21.055Z",
+  "runId": "51042204921",
+  "startedAt": "2026-12-22T11:09:39.983Z",
+  "finishedAt": "2026-12-22T11:10:00.649Z",
   "sites": {
     "sitesuserguide": {
       "result": "complete",
       "reason": "accessibility rule 20 (“ARIA attribute does not exist”) has no WHM issue type; policy “[QA] Google Docs” has no WHM issue type; policy “[QA] Google Docs Forms” has no WHM issue type; policy “[QA] Links to Stanford Digital Repository (sdr.stanford.edu)” has no WHM issue type; policy “[A11y] Captions Project: YouTube Links” has no WHM issue type; policy “[A11y] [QA] Documents” has no WHM issue type; policy “[QA] Service Now - Get Help” has no WHM issue type",
-      "finishedAt": "2026-12-21T11:10:21.052Z",
+      "finishedAt": "2026-12-22T11:10:00.646Z",
       "source": "live"
     },
     "webservices": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-21T11:10:21.053Z",
+      "finishedAt": "2026-12-22T11:10:00.646Z",
       "source": "sample"
     },
     "decanter": {
       "result": "sample",
       "reason": null,
-      "finishedAt": "2026-12-21T11:10:21.053Z",
+      "finishedAt": "2026-12-22T11:10:00.647Z",
       "source": "sample"
     }
   }
